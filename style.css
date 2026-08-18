@@ -1,0 +1,316 @@
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    color: #234f79;
+}
+
+
+.navbar-brand {
+    color: #174f86 !important;
+}
+
+
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f2f8ff
+    );
+
+    min-height: 650px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.min-vh-75 {
+    min-height: 650px;
+}
+
+
+.hero h1 {
+    font-size: 58px;
+
+    color: #18568c;
+
+    margin-bottom: 35px;
+}
+
+
+.hero p {
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #444;
+
+    max-width: 650px;
+}
+
+
+/* BANK IMAGE */
+
+.bank-image {
+    font-size: 180px;
+
+    position: relative;
+}
+
+
+.bank-image span {
+    font-size: 90px;
+
+    position: absolute;
+
+    right: 20%;
+
+    bottom: 5%;
+}
+
+
+
+
+.payment-section {
+    min-height: 450px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+
+.payment-section h2 {
+    font-size: 42px;
+
+    margin-bottom: 30px;
+}
+
+
+.payment-section p {
+    color: #444;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+}
+
+
+.payment-image {
+    font-size: 110px;
+}
+
+
+
+.footer {
+    background: #f5f7fa;
+
+    color: #42627e;
+}
+
+
+.footer h5 {
+    color: #245d8f;
+
+    margin-bottom: 20px;
+}
+
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+
+.copyright {
+    background: #e7e9eb;
+
+    padding: 18px;
+
+    text-align: center;
+}
+
+
+
+
+.auth-page {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(
+            135deg,
+            #dfefff,
+            #ffffff
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px;
+}
+
+
+.auth-card {
+    width: 100%;
+
+    max-width: 450px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 10px 35px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+.logo {
+    font-size: 55px;
+}
+
+
+.auth-card h2 {
+    color: #17598e;
+}
+
+
+/* =========================
+   DASHBOARD
+========================= */
+
+.dashboard-page {
+    min-height: 100vh;
+
+    background: #eef4f9;
+}
+
+
+.welcome-box {
+    background:
+        linear-gradient(
+            120deg,
+            #17283c,
+            #2f617d
+        );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+
+    border-radius:
+        0 0 10px 10px;
+}
+
+
+.welcome-box h1 {
+    margin: 0;
+
+    font-size: 38px;
+}
+
+
+.welcome-box p {
+    font-size: 20px;
+
+    margin: 8px 0 0;
+}
+
+
+/* BANK CARD */
+
+.bank-card {
+    min-height: 230px;
+
+    padding: 25px;
+
+    border: 1px solid white;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.08);
+
+    background: rgba(
+        255,
+        255,
+        255,
+        0.9
+    );
+}
+
+
+.bank-card h2 {
+    text-align: center;
+
+    font-size: 32px;
+
+    margin-bottom: 25px;
+}
+
+
+/* BALANCE */
+
+.balance-box {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    box-shadow:
+        0 5px 20px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+.balance-box h4 {
+    color: #0d6efd;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+
+    .hero {
+        text-align: center;
+    }
+
+
+    .bank-image {
+        font-size: 110px;
+
+        margin-top: 30px;
+    }
+
+
+    .payment-section {
+        text-align: center;
+    }
+
+
+    .payment-section h2 {
+        font-size: 32px;
+    }
+
+}
